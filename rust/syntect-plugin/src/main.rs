@@ -18,9 +18,7 @@ extern crate syntect;
 #[macro_use]
 extern crate xi_plugin_lib;
 
-use xi_plugin_lib::caching_plugin;
-
-use xi_plugin_lib::caching_plugin::{PluginCtx, SpansBuilder};
+use xi_plugin_lib::caching_plugin::{self, PluginCtx, SpansBuilder};
 
 use syntect::parsing::{ParseState, ScopeStack, SyntaxSet};
 use syntect::highlighting::{Color, FontStyle, Highlighter, HighlightIterator, HighlightState,
