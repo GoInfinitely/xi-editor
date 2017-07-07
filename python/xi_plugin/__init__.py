@@ -12,6 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-from .plugin import Plugin, start_plugin
+from .plugin import Plugin, GlobalPlugin
+from .view import View
+from .host import start_plugin
 from .edit import Edit
 from . import style
